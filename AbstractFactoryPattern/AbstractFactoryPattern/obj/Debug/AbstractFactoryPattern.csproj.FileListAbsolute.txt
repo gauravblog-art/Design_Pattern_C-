@@ -1,0 +1,6 @@
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\AbstractFactoryPattern\AbstractFactoryPattern\bin\Debug\AbstractFactoryPattern.exe
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\AbstractFactoryPattern\AbstractFactoryPattern\bin\Debug\AbstractFactoryPattern.pdb
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\AbstractFactoryPattern\AbstractFactoryPattern\obj\Debug\AbstractFactoryPattern.csproj.AssemblyReference.cache
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\AbstractFactoryPattern\AbstractFactoryPattern\obj\Debug\AbstractFactoryPattern.csproj.CoreCompileInputs.cache
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\AbstractFactoryPattern\AbstractFactoryPattern\obj\Debug\AbstractFactoryPattern.exe
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\AbstractFactoryPattern\AbstractFactoryPattern\obj\Debug\AbstractFactoryPattern.pdb

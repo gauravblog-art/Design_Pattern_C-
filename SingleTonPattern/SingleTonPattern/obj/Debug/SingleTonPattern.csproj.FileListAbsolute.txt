@@ -1,0 +1,6 @@
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\SingleTonPattern\SingleTonPattern\obj\Debug\SingleTonPattern.csproj.AssemblyReference.cache
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\SingleTonPattern\SingleTonPattern\obj\Debug\SingleTonPattern.csproj.CoreCompileInputs.cache
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\SingleTonPattern\SingleTonPattern\bin\Debug\SingleTonPattern.exe
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\SingleTonPattern\SingleTonPattern\bin\Debug\SingleTonPattern.pdb
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\SingleTonPattern\SingleTonPattern\obj\Debug\SingleTonPattern.exe
+C:\Users\acer\Desktop\Interviews_prip\Design_Pattern\SingleTonPattern\SingleTonPattern\obj\Debug\SingleTonPattern.pdb
